@@ -1,3 +1,3 @@
-#Hey!, welcome to shop mag api.
+# Hey!, welcome to shop mag api.
 
-##I'm Nima, wait for docs 🐢🔥🧠
+## I'm Nima, wait for docs 🐢🔥🧠
